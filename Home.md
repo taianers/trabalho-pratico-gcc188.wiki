@@ -11,22 +11,26 @@
 ## Como rodar o projeto
 
 ### Instalações necessárias
-[Nodejs](https://nodejs.org/en/download/)
-[MongoDB](https://docs.mongodb.com/manual/installation/)
+* [Nodejs](https://nodejs.org/en/download/)
+* [MongoDB](https://docs.mongodb.com/manual/installation/)
 
-- Backend
+### Backend
 
+Para instalar dependências:
 ```
 npm install
 ```
+Para rodar aplicação:
 ```
 npm run serve
 ```
-- Frontend
+### Frontend
 
+Para instalar dependências:
 ```
 npm install
 ```
+Para rodar aplicação:
 ```
 npm run serve
 ```
