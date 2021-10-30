@@ -10,6 +10,10 @@
 
 ## Como rodar o projeto
 
+### Instalações necessárias
+[Nodejs](https://nodejs.org/en/download/)
+[MongoDB](https://docs.mongodb.com/manual/installation/)
+
 - Backend
 
 ```
