@@ -1,4 +1,4 @@
-### Documentações gerais centralizadas
+## Documentações gerais centralizadas
 
 [Documento de requisitos](https://docs.google.com/document/d/1-uHdnkQCpO5YkirVAUurjqZVoXNoGeTP/edit?usp=sharing&ouid=106721807456019186060&rtpof=true&sd=true)
 
