@@ -8,3 +8,21 @@
 
 [Padrões Adotados](https://github.com/taianers/trabalho-pratico-gcc188/tree/master/Padr%C3%B5es%20Adotados)
 
+## Como rodar o projeto
+
+- Backend
+
+```
+npm install
+```
+```
+npm run serve
+```
+- Frontend
+
+```
+npm install
+```
+```
+npm run serve
+```
